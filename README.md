@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Dhruv 👋
 
-<!--
-**dhruvgrover1251/dhruvgrover1251** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine Learning Engineer at [Prodigal](https://www.prodigaltech.com), IIT Roorkee alum. I work on LLM fine-tuning, evaluation and simulation for voice AI agents, and agentic platforms.
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** [dhruvgrover1251.github.io](https://dhruvgrover1251.github.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### ✍️ Writing
+
+Interactive explainers that build LLMs up from the math:
+
+- [How transformers work: Q, K, V and the decoder block](https://dhruvgrover1251.github.io/blog/transformer-basics)
+- [LLM inference explained: prefill, decode and the KV cache](https://dhruvgrover1251.github.io/blog/llm-inference)
+
+#### 🔧 Selected projects
+
+- [ThinkFlow](https://github.com/dhruvgrover1251/ThinkFlow): agentic RAG with LangGraph and hybrid retrieval
+- [Brain tumor detection](https://github.com/dhruvgrover1251/Brain_Tumor_Detection_Project): VGG16 fine-tuned on MRI scans
+- [Playing with GANs](https://github.com/dhruvgrover1251/Playing_with_GANs): DCGANs on CelebA and MNIST
+
+[LinkedIn](https://linkedin.com/in/dhruv-grover-8329481a1/) · [Blog RSS](https://dhruvgrover1251.github.io/feed.xml)
